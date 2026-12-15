@@ -1,9 +1,9 @@
 tool,count
-ScreenConnect,1000
-Atera,616
+ScreenConnect,1006
+Atera,621
 NetSupport Manager,207
-AnyDesk,179
-Kaseya,173
+AnyDesk,181
+Kaseya,174
 Faronics Deploy,163
 RPort,156
 TiFLUX,130
@@ -17,8 +17,8 @@ SuperOps,34
 Quick Assist,31
 Rapid7,26
 MSP360,23
+Fortra,21
 Syncro,21
-Fortra,20
 Barracuda,14
 RemoteCall,14
 Teramind,12
@@ -30,7 +30,7 @@ MeshCentral,10
 Action1,10
 TeamViewer,9
 Tailscale,8
-Aspia,5
+Aspia,6
 Itarian,4
 Tanium,4
 ZeroTier,3
