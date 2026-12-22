@@ -1,8 +1,8 @@
 tool,count
-ScreenConnect,1048
-Atera,645
+ScreenConnect,1052
+Atera,648
 NetSupport Manager,207
-AnyDesk,195
+AnyDesk,197
 Kaseya,175
 Faronics Deploy,163
 RPort,156
@@ -15,7 +15,7 @@ UltraVNC,39
 RAdmin,39
 SuperOps,34
 Quick Assist,31
-Fortra,28
+Fortra,29
 Rapid7,26
 MSP360,23
 Syncro,21
