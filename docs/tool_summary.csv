@@ -1,6 +1,6 @@
 tool,count
-ScreenConnect,1060
-Atera,654
+ScreenConnect,1064
+Atera,657
 NetSupport Manager,207
 AnyDesk,197
 Kaseya,175
@@ -14,8 +14,8 @@ GotoHTTP,47
 UltraVNC,39
 RAdmin,39
 SuperOps,34
+Fortra,32
 Quick Assist,31
-Fortra,31
 Rapid7,26
 MSP360,23
 Syncro,21
